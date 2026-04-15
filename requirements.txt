@@ -1,0 +1,3 @@
+telegram bot atoken pi
+python-telegram-bot
+requests

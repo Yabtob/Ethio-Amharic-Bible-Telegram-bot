@@ -1,0 +1,7 @@
+CREATE TABLE verses (
+id INTEGER PRIMARY KEY,
+book TEXT,
+chapter INTEGER,
+verse INTEGER,
+text TEXT
+);
